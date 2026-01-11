@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>test123.aiworktools - NFT Subdomain</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 600px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .domain-name {
+            font-size: 2.5em;
+            font-weight: bold;
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .badge {
+            display: inline-block;
+            background: #10b981;
+            color: white;
+            padding: 8px 16px;
+            border-radius: 20px;
+            font-size: 0.9em;
+            font-weight: 600;
+            margin-bottom: 20px;
+        }
+
+        .nft-info {
+            background: #f8fafc;
+            border-radius: 12px;
+            padding: 30px;
+            margin: 20px 0;
+        }
+
+        .info-item {
+            display: flex;
+            align-items: start;
+            margin-bottom: 20px;
+            padding-bottom: 20px;
+            border-bottom: 1px solid #e2e8f0;
+        }
+
+        .info-item:last-child {
+            border-bottom: none;
+            margin-bottom: 0;
+            padding-bottom: 0;
+        }
+
+        .info-icon {
+            font-size: 1.5em;
+            margin-right: 15px;
+            min-width: 30px;
+        }
+
+        .info-content {
+            flex: 1;
+        }
+
+        .info-label {
+            font-size: 0.85em;
+            color: #64748b;
+            font-weight: 600;
+            text-transform: uppercase;
+            margin-bottom: 5px;
+        }
+
+        .info-value {
+            font-size: 1.1em;
+            color: #1e293b;
+            word-break: break-all;
+            font-family: 'Courier New', monospace;
+        }
+
+        .links {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            margin-top: 30px;
+        }
+
+        .btn {
+            display: block;
+            text-align: center;
+            padding: 15px;
+            border-radius: 10px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .btn-primary {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+        }
+
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(240, 147, 251, 0.4);
+        }
+
+        .btn-secondary {
+            background: #f1f5f9;
+            color: #475569;
+        }
+
+        .btn-secondary:hover {
+            background: #e2e8f0;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            padding-top: 30px;
+            border-top: 1px solid #e2e8f0;
+            color: #64748b;
+            font-size: 0.9em;
+        }
+
+        .powered-by {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            margin-top: 15px;
+        }
+
+        .logo {
+            font-weight: 700;
+            color: #f5576c;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="domain-name">test123.aiworktools</div>
+            <span class="badge">NFT Subdomain</span>
+        </div>
+
+        <div class="nft-info">
+            <div class="info-item">
+                <div class="info-icon">🎟️</div>
+                <div class="info-content">
+                    <div class="info-label">Token ID</div>
+                    <div class="info-value">#3</div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">👤</div>
+                <div class="info-content">
+                    <div class="info-label">Owner</div>
+                    <div class="info-value">0xCafB8B7BccfF0379a8df7EF4F613914D4cebd34B</div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">📜</div>
+                <div class="info-content">
+                    <div class="info-label">NFT Contract</div>
+                    <div class="info-value">0x6fa494C9D0e96262FC041d5534bB388544D0Caa6</div>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-icon">🌐</div>
+                <div class="info-content">
+                    <div class="info-label">Network</div>
+                    <div class="info-value">Flare Coston2 Testnet</div>
+                </div>
+            </div>
+        </div>
+
+        <div class="links">
+            <a href="https://coston2-explorer.flare.network/token/0x6fa494C9D0e96262FC041d5534bB388544D0Caa6/instance/3"
+               class="btn btn-primary" target="_blank">
+                View NFT on Flare Explorer
+            </a>
+            <a href="https://coston2-explorer.flare.network/address/0xCafB8B7BccfF0379a8df7EF4F613914D4cebd34B"
+               class="btn btn-secondary" target="_blank">
+                View Owner Address
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>This subdomain is secured by an NFT on Flare Network</p>
+            <p>DNS records stored on Handshake blockchain</p>
+            <div class="powered-by">
+                <span>Powered by</span>
+                <span class="logo">Handshake</span>
+                <span>+</span>
+                <span class="logo">Flare</span>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

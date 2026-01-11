@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aiworktools NFT Subdomains</title>
+    <script>
+        // Automatic subdomain routing
+        (function() {
+            const hostname = window.location.hostname;
+            const pathname = window.location.pathname;
+
+            // If already on a specific page, don't redirect
+            if (pathname.includes('.html') && pathname !== '/index.html') {
+                return;
+            }
+
+            // Check which subdomain we're on
+            if (hostname.startsWith('demo.')) {
+                window.location.href = '/aiworktools-subdomains/demo.html';
+            } else if (hostname.startsWith('test123.')) {
+                window.location.href = '/aiworktools-subdomains/test123.html';
+            } else if (hostname.startsWith('verified.')) {
+                window.location.href = '/aiworktools-subdomains/verified.html';
+            }
+            // Otherwise stay on index page showing all subdomains
+        })();
+    </script>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+
+        .container {
+            background: white;
+            border-radius: 20px;
+            padding: 40px;
+            max-width: 800px;
+            width: 100%;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        h1 {
+            font-size: 2.5em;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .subtitle {
+            color: #64748b;
+            font-size: 1.1em;
+        }
+
+        .subdomains {
+            display: grid;
+            gap: 20px;
+            margin-top: 30px;
+        }
+
+        .subdomain-card {
+            background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
+            border-radius: 12px;
+            padding: 25px;
+            text-decoration: none;
+            color: inherit;
+            transition: all 0.3s;
+            border: 2px solid transparent;
+        }
+
+        .subdomain-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+            border-color: #667eea;
+        }
+
+        .subdomain-name {
+            font-size: 1.5em;
+            font-weight: 700;
+            color: #1e293b;
+            margin-bottom: 10px;
+        }
+
+        .subdomain-info {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .token-id {
+            background: #667eea;
+            color: white;
+            padding: 5px 15px;
+            border-radius: 20px;
+            font-weight: 600;
+            font-size: 0.9em;
+        }
+
+        .view-btn {
+            background: #10b981;
+            color: white;
+            padding: 8px 20px;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: all 0.3s;
+        }
+
+        .subdomain-card:hover .view-btn {
+            background: #059669;
+        }
+
+        .footer {
+            text-align: center;
+            margin-top: 40px;
+            padding-top: 30px;
+            border-top: 1px solid #e2e8f0;
+            color: #64748b;
+        }
+
+        .logo {
+            font-weight: 700;
+            color: #667eea;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎨 Aiworktools NFT Subdomains</h1>
+            <p class="subtitle">Handshake DNS powered by Flare Network NFTs</p>
+        </div>
+
+        <div class="subdomains">
+            <a href="demo.html" class="subdomain-card">
+                <div class="subdomain-name">demo.aiworktools</div>
+                <div class="subdomain-info">
+                    <span class="token-id">Token #2</span>
+                    <span class="view-btn">View NFT →</span>
+                </div>
+            </a>
+
+            <a href="test123.html" class="subdomain-card">
+                <div class="subdomain-name">test123.aiworktools</div>
+                <div class="subdomain-info">
+                    <span class="token-id">Token #3</span>
+                    <span class="view-btn">View NFT →</span>
+                </div>
+            </a>
+
+            <a href="verified.html" class="subdomain-card">
+                <div class="subdomain-name">verified.aiworktools</div>
+                <div class="subdomain-info">
+                    <span class="token-id">Token #4</span>
+                    <span class="view-btn">View NFT →</span>
+                </div>
+            </a>
+        </div>
+
+        <div class="footer">
+            <p>These subdomains are secured by NFTs on Flare Network</p>
+            <p>DNS records stored on Handshake blockchain</p>
+            <p style="margin-top: 15px;">
+                Powered by <span class="logo">Handshake</span> + <span class="logo">Flare</span>
+            </p>
+        </div>
+    </div>
+</body>
+</html>
